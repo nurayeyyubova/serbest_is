@@ -1,11 +1,10 @@
-/* ===== 1. VARIABLES & RESET ===== */
 :root {
     --red: hsl(7, 99%, 70%);
     --yellow: hsl(51, 100%, 49%);
-    --green-dark: hsl(167, 40%, 24%);   /* Graphic Design text */
-    --blue-dark: hsl(198, 62%, 26%);    /* Photography text */
-    --green: hsl(167, 34%, 41%);        /* footer links */
-    --green-light: hsl(167, 44%, 70%);  /* footer background */
+    --green-dark: hsl(167, 40%, 24%);   
+    --blue-dark: hsl(198, 62%, 26%);    
+    --green: hsl(167, 34%, 41%);       
+    --green-light: hsl(167, 44%, 70%); 
     --grey-950: hsl(212, 27%, 19%);
     --grey-550: hsl(232, 10%, 55%);
     --grey-400: hsl(210, 4%, 67%);
@@ -53,7 +52,6 @@ figcaption strong {
 }
 
 
-/* ===== 2. HERO + NAV (mobile first) ===== */
 .hero {
     height: 538px;
     background-image: url("assets/images/mobile/image-header.jpg");
@@ -79,8 +77,6 @@ figcaption strong {
     border: none;
     cursor: pointer;
 }
-
-/* Mobile dropdown: hidden until JS adds the class "open" */
 .menu {
     display: none;
     position: absolute;
@@ -91,7 +87,7 @@ figcaption strong {
     padding: 63px 0 39px;
     background-color: var(--cream);
     text-align: center;
-    clip-path: polygon(0 24px, calc(100% - 23px) 24px, 100% 0, 100% 100%, 0 100%);  /* little notch top right */
+    clip-path: polygon(0 24px, calc(100% - 23px) 24px, 100% 0, 100% 100%, 0 100%);  
 }
 
 .menu.open {
@@ -116,7 +112,7 @@ figcaption strong {
     color: var(--grey-950);
 }
 
-/* Contact button (yellow on mobile, white on desktop) */
+
 .menu .btn-contact {
     display: inline-block;
     padding: 16px 32px;
@@ -148,13 +144,13 @@ figcaption strong {
 }
 
 
-/* ===== 3. FEATURES (Transform + Stand out) ===== */
+
 .feature {
     display: flex;
     flex-direction: column;
 }
 
-/* On mobile the picture is always on top */
+
 .feature-transform {
     flex-direction: column-reverse;
 }
@@ -181,7 +177,7 @@ figcaption strong {
     line-height: 1.6;
 }
 
-/* "Learn more" link with the coloured highlight under it */
+
 .learn-more {
     position: relative;
     z-index: 0;
@@ -216,8 +212,6 @@ figcaption strong {
     opacity: 0.75;
 }
 
-
-/* ===== 4. SERVICES (Graphic Design + Photography) ===== */
 .service {
     position: relative;
 }
@@ -256,8 +250,6 @@ figcaption strong {
     color: var(--blue-dark);
 }
 
-
-/* ===== 5. TESTIMONIALS ===== */
 .testimonials {
     padding: 80px 32px;
     text-align: center;
@@ -292,7 +284,7 @@ figcaption strong {
 }
 
 .testimonial blockquote {
-    flex: 1;                 /* pushes the names down so they line up */
+    flex: 1;                
     margin-bottom: 32px;
     line-height: 1.6;
 }
@@ -311,10 +303,9 @@ figcaption span {
 }
 
 
-/* ===== 6. GALLERY ===== */
 .gallery {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);   /* 2 x 2 on mobile */
+    grid-template-columns: repeat(2, 1fr);
 }
 
 .gallery img {
@@ -322,7 +313,6 @@ figcaption span {
 }
 
 
-/* ===== 7. FOOTER ===== */
 .footer {
     padding: 80px 24px;
     background-color: var(--green-light);
@@ -357,16 +347,13 @@ figcaption span {
     gap: 16px;
 }
 
-/* hover: turn the (dark) icons white */
 .socials a:hover img {
     filter: brightness(0) invert(1);
 }
 
 
-/* ===== 8. DESKTOP (768px and up) ===== */
 @media (min-width: 768px) {
 
-    /* --- Hero + nav --- */
     .hero {
         height: 800px;
         background-image: url("assets/images/desktop/image-header.jpg");
@@ -384,7 +371,6 @@ figcaption span {
         display: none;
     }
 
-    /* the menu becomes a normal row */
     .menu {
         position: static;
         display: flex;
@@ -430,7 +416,6 @@ figcaption span {
         margin-top: 100px;
     }
 
-    /* --- Features: text and picture side by side --- */
     .feature,
     .feature-transform {
         flex-direction: row;
@@ -467,7 +452,6 @@ figcaption span {
         margin-bottom: 40px;
     }
 
-    /* --- Services side by side --- */
     .services {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -485,7 +469,6 @@ figcaption span {
         font-size: 15px;
     }
 
-    /* --- Testimonials in 3 columns --- */
     .testimonials {
         padding: 150px 40px 140px;
     }
@@ -509,12 +492,10 @@ figcaption span {
         margin-bottom: 64px;
     }
 
-    /* --- Gallery in one row --- */
     .gallery {
         grid-template-columns: repeat(4, 1fr);
     }
 
-    /* --- Footer --- */
     .footer {
         padding: 80px 24px 96px;
     }
