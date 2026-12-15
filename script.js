@@ -1,4 +1,3 @@
-
 const menuBtn=document.querySelector("#menuBtn");
 const menu=document.querySelector("#menu");
 const menuLinks=document.querySelectorAll("#menu a");
